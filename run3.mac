@@ -1,0 +1,11 @@
+
+/control/verbose 2
+/control/saveHistory
+/run/verbose 2
+
+# 添加详细跟踪设置 - 在initialize之后
+/tracking/verbose 1
+/event/verbose 1
+
+/run/initialize
+/run/beamOn 1
